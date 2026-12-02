@@ -67,3 +67,8 @@ skills:
     domain: travel_planning
     skill_file: docs/skills/paula/SKILL.md
     status: active
+  skill-router:
+    name: Skill Router / Loader
+    domain: skill_bootstrap
+    skill_file: docs/skills/skill-router/SKILL.md
+    status: active
